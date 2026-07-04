@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+server_out*.log
+server_err*.log
+.env
